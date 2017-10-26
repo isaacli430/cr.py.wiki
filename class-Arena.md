@@ -1,3 +1,4 @@
-*number*
+**number**
+
 Returns the arena's order/number. (e.g. Legendary Arena would be "Arena 11")
 
